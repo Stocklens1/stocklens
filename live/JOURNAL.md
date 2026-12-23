@@ -1,0 +1,12 @@
+# StockLens live journal
+
+Each entry is written when a new US market day is scored. Scores use the deployed model; this is a paper record, not financial advice.
+
+## 2026-12-22
+
+- Written: 2026-12-23T01:10:11Z | scored 147 stocks | Buy 0 | Leans up 3
+- Top scores: BIIB 0.526 (Leans up, 298.19), CRM 0.525 (Leans up, 154.69), HUM 0.524 (Leans up, 422.90), SNPS 0.522 (No clear edge, 422.10), LLY 0.522 (No clear edge, 1321.72), PFE 0.521 (No clear edge, 26.27)
+- New paper picks:
+  - BIIB Leans up p=0.526 at 298.19 (Biogen Inc.); story: Biogen Marks a Decade of Innovation in Spinal Muscular Atrophy: From Pioneering SPINRAZA® (nusinersen) to Shaping the Next Era of Care
+  - CRM Leans up p=0.525 at 154.69 (Salesforce, Inc.); story: Is Salesforce (CRM) Reasonable After Its 41% Slide And AI Push?
+  - HUM Leans up p=0.524 at 422.90 (Humana Inc.); story: U.S. Hospital Payer Rates Analysis Compares Negotiated Reimbursement for a Selected Payer Across Up to 12 Hospitals Using Transparency in Coverage Data
