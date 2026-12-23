@@ -1,30 +1,30 @@
 # StockLens live paper report
 
-Last update: 2026-12-23T01:10:11Z  
-Latest market data: 2026-12-22 close  
+Last update: 2026-12-23T21:21:33Z  
+Latest market data: 2026-12-23 close  
 Universe: 147 development stocks + SPY + 11 SPDR sector ETFs (12 holdout stocks excluded: ADSK, AON, CHTR, CMG, DXCM, FAST, IDXX, KEYS, ON, TTWO, VRSK, WDAY)
 
 The scores come from the deployed 9-term model compiled from `native/analysis.cpp` (the same code the Windows app uses). This file is a paper record, not financial advice.
 
 ## Today's predictions
 
-- Scored: 147 stocks on 2026-12-22
-- Verdicts: Buy 0, Leans up 3, No clear edge 144
+- Scored: 147 stocks on 2026-12-23
+- Verdicts: Buy 0, Leans up 0, No clear edge 147
 
 | Ticker | Company | p | Verdict | Close |
 |---|---|---:|---|---:|
-| BIIB | Biogen Inc. | 0.5260 | Leans up | 298.19 |
-| CRM | Salesforce, Inc. | 0.5247 | Leans up | 154.69 |
-| HUM | Humana Inc. | 0.5236 | Leans up | 422.90 |
-| SNPS | Synopsys, Inc. | 0.5221 | No clear edge | 422.10 |
-| LLY | Eli Lilly and Company | 0.5218 | No clear edge | 1321.72 |
-| PFE | Pfizer Inc. | 0.5206 | No clear edge | 26.27 |
-| MRK | Merck & Co., Inc. | 0.5204 | No clear edge | 136.19 |
-| DIS | The Walt Disney Company | 0.5201 | No clear edge | 132.15 |
-| TGT | Target Corporation | 0.5200 | No clear edge | 160.64 |
-| AMGN | Amgen Inc. | 0.5185 | No clear edge | 466.96 |
-| JNJ | Johnson & Johnson | 0.5185 | No clear edge | 254.42 |
-| ABBV | AbbVie Inc. | 0.5184 | No clear edge | 288.17 |
+| MU | Micron Technology, Inc. | 0.5144 | No clear edge | 771.03 |
+| BIIB | Biogen Inc. | 0.5139 | No clear edge | 300.63 |
+| HUM | Humana Inc. | 0.5120 | No clear edge | 434.76 |
+| DHR | Danaher Corporation | 0.5112 | No clear edge | 236.64 |
+| TGT | Target Corporation | 0.5105 | No clear edge | 160.39 |
+| ABBV | AbbVie Inc. | 0.5093 | No clear edge | 290.74 |
+| AMGN | Amgen Inc. | 0.5083 | No clear edge | 473.88 |
+| SNPS | Synopsys, Inc. | 0.5068 | No clear edge | 422.41 |
+| PANW | Palo Alto Networks, Inc. | 0.5062 | No clear edge | 496.60 |
+| CRM | Salesforce, Inc. | 0.5058 | No clear edge | 153.80 |
+| REGN | Regeneron Pharmaceuticals, Inc. | 0.5057 | No clear edge | 1043.34 |
+| ADP | Automatic Data Processing, Inc. | 0.5057 | No clear edge | 312.50 |
 
 ## Live evaluation (matured 5-day outcomes)
 
@@ -37,9 +37,9 @@ Open: 3
 
 | Entry | Ticker | Verdict | p | Entry | Last | Status | Net return | SPY return | Edge |
 |---|---|---|---:|---:|---:|---|---:|---:|---:|
-| 2026-12-22 | BIIB | Leans up | 0.526 | 298.19 | 298.19 | open | | | |
-| 2026-12-22 | CRM | Leans up | 0.525 | 154.69 | 154.69 | open | | | |
-| 2026-12-22 | HUM | Leans up | 0.524 | 422.90 | 422.90 | open | | | |
+| 2026-12-22 | BIIB | Leans up | 0.526 | 298.19 | 300.63 | open | | | |
+| 2026-12-22 | CRM | Leans up | 0.525 | 154.69 | 153.80 | open | | | |
+| 2026-12-22 | HUM | Leans up | 0.524 | 422.90 | 434.76 | open | | | |
 
 Entry rule: open on Buy or Leans up, one position per ticker at a time, exit at the close 5 trading days later. Net return subtracts 0.10% for costs.
 
