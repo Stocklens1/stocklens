@@ -1,0 +1,4 @@
+entry_date,ticker,label,p,entry_price,spy_entry,last_date,last_price,spy_last,status,exit_date,exit_price,spy_exit,ret_pct,spy_ret_pct,edge_net_pts
+2026-12-22,BIIB,Leans up,0.52602441,298.1900,728.7000,2026-12-22,298.1900,728.7000,open,,,,,,
+2026-12-22,CRM,Leans up,0.52467371,154.6900,728.7000,2026-12-22,154.6900,728.7000,open,,,,,,
+2026-12-22,HUM,Leans up,0.52361834,422.9000,728.7000,2026-12-22,422.9000,728.7000,open,,,,,,
