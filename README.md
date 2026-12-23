@@ -6,6 +6,14 @@ This repository is the public record: app source, rules, results (including a se
 
 **Not financial advice.** It is a research and paper-trading tool.
 
+## Download (Windows)
+
+Prebuilt exe: **[Releases → v0.1.0 → StockLens.exe](https://github.com/Stocklens1/stocklens/releases/tag/v0.1.0)**. Windows 10/11 x64, about 1.8 MB, no installer.
+
+- The exe is unsigned, so SmartScreen may show a warning (More info, then Run anyway).
+- This build is cross-compiled from `app/` with MinGW-w64 and has **not** been clicked through on Windows by the author yet. Please report breakage in Discussions.
+- SHA-256: `6bac7a07aaf52a799933854e4e672f88e2e125e70b501e6d90b37695469fac69`
+
 ## What it does
 
 - 8 tabs: Overview, Past matches, News, Social, Watchlist, Signals, Paper, Method.
