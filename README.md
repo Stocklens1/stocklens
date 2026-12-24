@@ -2,7 +2,7 @@
 
 A small native Windows stock tool: one ~1.8 MB `.exe` (C++17, Win32, no Python, no account, no telemetry). It scores 147 large US stocks from daily bars with a 9-term logistic model and gives a verdict: **Buy**, **Leans up**, or — most days — **No clear edge**.
 
-This repository is the public record: app source, rules, results (including a search that failed), and a live paper ledger.
+This repository is the public record: app source, rules, results (including two searches that failed their holdout), and a live paper ledger.
 
 **Not financial advice.** It is a research and paper-trading tool.
 
@@ -60,7 +60,20 @@ A 15-hour search tried **166,493** candidate models on development stocks and ke
 
 So it was not deployed. Full report: [docs/first_search_report.md](docs/first_search_report.md).
 
-A second search (159 stocks + SPY, 57 inputs, 20 walk-forward folds 2005–2024) is running now against a **new** 12-stock holdout that has never entered fitting, selection or scoring. It ends 2026-12-24 06:28 UTC. It will be deployed only if that holdout passes. Otherwise this README will say so.
+## The second search I did not ship (2026-12-24)
+
+A longer search ran from 2026-12-23 00:15 UTC to 2026-12-24 06:28 UTC: 159 stocks + SPY, daily data from 2000, 57 inputs (it adds volume and sector-fund features), and 20 yearly walk-forward folds (2005–2024) on development stocks only. It tried **3,726** candidates and kept the best one by the same walk-forward rule (mean of 0.5 × top-5% net + 0.5 × top-10% net, minus 0.35 × the fold spread; 0.10% round-trip cost; no overlapping trades).
+
+The best candidate used one input: `spy_ddown252` (how far SPY is below its 1-year high, in percent). Like the first search's winner, it is a market-timing rule: every stock gets the same score on a given day. The development folds looked strong: 20 of 20 positive, top 5% +2.48% net, top 10% +1.46% net.
+
+Scored once on a **new** holdout of 12 unseen stocks (AON, ADSK, CHTR, CMG, DXCM, FAST, IDXX, TTWO, VRSK, WDAY, ON, KEYS), the edge did not hold:
+
+| holdout, 12 unseen stocks | top 5% / 10% long, 0.10% cost | random-entry p |
+|---|---|---:|
+| all years (3,186 trades) | 49.8% wins, +0.02% average per 5-day hold | 0.73 |
+| 2025–2026 only (324 trades) | 43.5% wins, −0.75% average | — |
+
+So it was not deployed. The deployed 9-term model is unchanged. Full report: [docs/second_search_report.md](docs/second_search_report.md).
 
 ## Live paper ledger
 
@@ -90,7 +103,7 @@ Price data is not in this repository (Yahoo Finance adjusted daily bars). The ap
 
 ```
 app/    Win32 app source (C++17), build.bat, tools
-docs/   Full manual, simulation report, failed-search report
+docs/   Full manual, simulation report, two failed-search reports
 live/   Live paper tracker (Python 3, standard library only), its C++ scorer, current record
 ```
 
