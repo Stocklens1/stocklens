@@ -222,10 +222,16 @@ search:
   sets around the best. Scores are not comparable with the 2019-2024 run above
   because the data, folds and inputs changed.
 
-The run started on 2026-12-23 00:15 UTC with a 12-hour clock and writes to
-`marathon2/`. While it is running, `marathon2/clock.txt` shows progress and
-`marathon2/log.txt` lists every candidate. `marathon2/final_report.md` is
-written when the clock ends, with the one and only holdout score.
+The run started on 2026-12-23 00:15 UTC and ended on 2026-12-24 06:30 UTC. It
+tried 3,726 candidates. The best used one input, `spy_ddown252` (SPY's
+distance below its 1-year high): another market-timing rule that gives every
+stock the same score on a given day. On the development folds it scored 1.624
+(20/20 folds positive, top 5% +2.48% net, top 10% +1.46% net). On the 12
+unseen holdout stocks the edge did not hold: top 5% / top 10% trades made
++0.02% net per 5-day hold (3,186 trades, 49.8% wins, random-entry luck
+p = 0.73); 2025-2026 only: -0.75% (43.5% wins). So it was not deployed:
+`marathon2/deploy_model.txt` was not applied and the deployed nine-term model
+is unchanged. Full tables are in `marathon2/final_report.md`.
 
 The app's live feature builder (`model_features` in `native/analysis.cpp`) now
 computes the same inputs: it reads volume from Yahoo's price history and the
@@ -292,7 +298,9 @@ only long ideas are tracked. Do not treat early live results as proof.
 alone trades overstates the independent evidence.
 - A 15-hour search in December 2026 found a market-timing model with much
   higher development scores, but it had no reliable edge on the 8 unseen
-  stocks. It was not deployed.
+  stocks. It was not deployed. A second, longer search (3,726 candidates, 57
+  inputs, 12 new unseen holdout stocks) also failed its holdout and was not
+  deployed. Neither search beat the simple nine-term model out of sample.
 - The earnings warning uses an estimate from past SEC filing dates, not a
   confirmed earnings calendar. Companies sometimes change their report dates.
 - The signal log and paper portfolio are a manual track record, not proof of
@@ -343,7 +351,7 @@ dist\StockLens.exe --simulate                      train, test and write simulat
 - `data/sectors`, `data/sector_map.csv` - 11 SPDR sector fund price files and the stock-to-fund map
 - `simulation_report.md` - latest full simulation output for the deployed model (made with the earlier 58-stock data)
 - `marathon/` - 15-hour search output: `final_report.md`, `deploy_model.txt` (not deployed), `state.txt`, `log.txt`, `results.csv`
-- `marathon2/` - long-history search started 2026-12-23: `final_report.md`, `deploy_model.txt` (if any), `state.txt`, `log.txt`, `results.csv`
+- `marathon2/` - long-history search 2026-12-23/24: `final_report.md`, `deploy_model.txt` (not applied), `state.txt`, `log.txt`, `results.csv`
 - `tools/apply_model.py` - copies a deploy model into `native/analysis.cpp`
 - `tools/fetch_long_history.py` - fetches the long price history, sector funds and sector map
 - `live/` - Linux-side live paper tracker: `score_main.cpp`, `run_daily.py`, `loop.sh`, `universe.txt`, `sector_etfs.txt`, `README.md`, `REPORT.md`, `JOURNAL.md`, `predictions.csv`, `features.csv`, `outcomes.csv`, `features_matured.csv`, `paper.csv`, `stories.csv`, `state.json`
