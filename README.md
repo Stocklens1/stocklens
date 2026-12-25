@@ -84,7 +84,7 @@ Since 2026-12-22 the live tracker (`live/`) scores the 147 development stocks af
 - Headlines behind each pick are saved at entry in [live/stories.csv](live/stories.csv).
 - Daily notes: [live/JOURNAL.md](live/JOURNAL.md).
 
-First day (2026-12-22): 147 scored, **0 Buy**, 3 Leans up (BIIB, CRM, HUM), 144 No clear edge; 3 open paper positions.
+First closes (through 2026-12-24): 3 market days scored (2026-12-22, 12-23, 12-24), 441 prediction rows, **0 Buy**, 4 Leans up (BIIB, CRM, HUM on 12-22; MU on 12-24), 4 open paper positions. No outcome has matured yet; the first 5-day outcomes are due after the 2026-12-30 close. 2026-12-25 is a market holiday.
 
 ## Build (Windows)
 
