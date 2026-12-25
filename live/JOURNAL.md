@@ -16,3 +16,10 @@ Each entry is written when a new US market day is scored. Scores use the deploye
 - Top scores: MU 0.514 (No clear edge, 771.03), BIIB 0.514 (No clear edge, 300.63), HUM 0.512 (No clear edge, 434.76), DHR 0.511 (No clear edge, 236.64), TGT 0.510 (No clear edge, 160.39), ABBV 0.509 (No clear edge, 290.74)
 - New paper picks: none
 
+## 2026-12-24
+
+- Written: 2026-12-25T16:44:42Z | scored 147 stocks | Buy 0 | Leans up 1
+- Top scores: MU 0.526 (Leans up, 760.19), AMD 0.523 (No clear edge, 481.10), MRVL 0.518 (No clear edge, 160.61), SNPS 0.516 (No clear edge, 425.73), LRCX 0.515 (No clear edge, 179.05), AMAT 0.512 (No clear edge, 297.52)
+- New paper picks:
+  - MU Leans up p=0.526 at 760.19 (Micron Technology, Inc.); story: Micron Stock (MU) Slips in Overnight Trading Despite Securing 9.6% Stake in Wolfspeed - TipRanks
+
